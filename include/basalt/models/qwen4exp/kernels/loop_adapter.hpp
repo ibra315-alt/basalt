@@ -65,6 +65,7 @@ struct LoopAdapter {
     int t_max = 3;                 ///< checkpoint trained T_max (for slot clamping)
     float lora_alpha = 32.0f;
     float cd_omega = 0.0f;
+    bool delta_rms_match = false;  ///< v4 contract: tanh gates + per-stream RMS-matched low-rank deltas
     int64_t n_layers = 48;
     int64_t n_embd = 2560;
     int64_t hc = 4;
